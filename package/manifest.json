@@ -1,7 +1,7 @@
 {
   "name": "LCVR_IndexFingers",
   "version_number": "1.0.0",
-  "website_url": "https://github.com/davistime122-ux/LCVR-IndexFingers?tab=readme-ov-file",
+  "website_url": "https://github.com/davistime122-ux/LCVR-IndexFingers",
   "description": "Move each finger with Valve Index controllers in LethalCompanyVR. Others with the mod can see your hands. Your controls stay the same.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2100",
