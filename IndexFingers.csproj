@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>IndexFingers</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <RestoreAdditionalProjectSources>https://nuget.bepinex.dev/v3/index.json</RestoreAdditionalProjectSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="helper\**;out\**;helperout\**;openvr_api.cs" />
+    <PackageReference Include="BepInEx.Core" Version="5.4.21" />
+    <PackageReference Include="UnityEngine.Modules" Version="2022.3.9" IncludeAssets="compile" />
+    <Reference Include="Unity.Netcode.Runtime" HintPath="$(GameDir)\Lethal Company_Data\Managed\Unity.Netcode.Runtime.dll" Private="false" />
+    <Reference Include="Unity.Collections" HintPath="$(GameDir)\Lethal Company_Data\Managed\Unity.Collections.dll" Private="false" />
+  </ItemGroup>
+</Project>

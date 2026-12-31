@@ -1,0 +1,18 @@
+{
+  "controller_type": "knuckles",
+  "name": "IndexFingers",
+  "bindings": {
+    "/actions/fingers": {
+      "skeleton": [
+        {
+          "output": "/actions/fingers/in/lefthand",
+          "path": "/user/hand/left/input/skeleton/left"
+        },
+        {
+          "output": "/actions/fingers/in/righthand",
+          "path": "/user/hand/right/input/skeleton/right"
+        }
+      ]
+    }
+  }
+}

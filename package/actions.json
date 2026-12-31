@@ -1,0 +1,26 @@
+{
+  "default_bindings": [
+    {
+      "controller_type": "knuckles",
+      "binding_url": "knuckles.json"
+    }
+  ],
+  "actions": [
+    {
+      "name": "/actions/fingers/in/lefthand",
+      "type": "skeleton",
+      "skeleton": "/skeleton/hand/left"
+    },
+    {
+      "name": "/actions/fingers/in/righthand",
+      "type": "skeleton",
+      "skeleton": "/skeleton/hand/right"
+    }
+  ],
+  "action_sets": [
+    {
+      "name": "/actions/fingers",
+      "usage": "leftright"
+    }
+  ]
+}
